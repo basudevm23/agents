@@ -17,7 +17,6 @@ Files Added
 Run Locally
 ```bash
 python main_interrupt_demo.py
-
 <!--BEGIN_BANNER_IMAGE-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="/.github/banner_dark.png">
