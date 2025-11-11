@@ -19,7 +19,6 @@ Run Locally
 python main_interrupt_demo.py
 
 <!--BEGIN_BANNER_IMAGE-->
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="/.github/banner_dark.png">
   <source media="(prefers-color-scheme: light)" srcset="/.github/banner_light.png">
